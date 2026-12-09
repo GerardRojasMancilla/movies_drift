@@ -7,6 +7,8 @@ import 'package:path_provider/path_provider.dart';
 
 import 'package:movies_drift/models/movie.dart';
 
+// comando dart run build_runner build --delete-conflicting-outputs
+
 //Debe ir esto si o si o sino el comando no sabe a donde aplicarlo 
 part 'database.g.dart';
 
